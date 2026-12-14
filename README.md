@@ -74,6 +74,12 @@ A comparação evidencia as variações mensais entre 2003, 2004 e 2005. Novembr
 
 ![Comparação mensal do faturamento por ano](imagens/comparacao_mensal_faturamento.png)
 
+### Faturamento por status dos pedidos
+
+Os pedidos com status Shipped concentram a maior parte do faturamento registrado na base. Os demais status merecem acompanhamento para compreender o andamento das operações.
+
+![Faturamento por status dos pedidos](imagens/faturamento_por_status.png)
+
 ## 💡 Insights de negócio
 
 A análise identificou oportunidades e pontos de atenção:
