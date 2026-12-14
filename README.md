@@ -68,6 +68,12 @@ Os Estados Unidos lideram o faturamento, seguidos por Espanha e França, indican
 
 ![Faturamento por país](imagens/faturamento_por_pais.png)
 
+### Comparação mensal do faturamento por ano
+
+A comparação evidencia as variações mensais entre 2003, 2004 e 2005. Novembro se destaca nos dois anos completos, enquanto 2005 apresenta dados somente até maio.
+
+![Comparação mensal do faturamento por ano](imagens/comparacao_mensal_faturamento.png)
+
 ## 💡 Insights de negócio
 
 A análise identificou oportunidades e pontos de atenção:
