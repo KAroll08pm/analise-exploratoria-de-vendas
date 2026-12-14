@@ -126,7 +126,6 @@ analise-exploratoria-de-vendas/
 ├── analise_vendas_notebook_revisado.ipynb
 └── README.md
 ```
-```
 
 ## 👩‍💻 Autora
 
