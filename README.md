@@ -116,8 +116,16 @@ A base de dados é carregada diretamente pelo código do notebook, portanto é n
 ```text
 analise-exploratoria-de-vendas/
 │
+├── imagens/
+│   ├── comparacao_mensal_faturamento.png
+│   ├── evolucao_mensal_faturamento.png
+│   ├── faturamento_por_linha_produto.png
+│   ├── faturamento_por_pais.png
+│   └── faturamento_por_status.png
+│
 ├── analise_vendas_notebook_revisado.ipynb
 └── README.md
+```
 ```
 
 ## 👩‍💻 Autora
