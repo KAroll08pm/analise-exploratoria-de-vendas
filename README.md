@@ -56,6 +56,12 @@ O gráfico apresenta a evolução do faturamento ao longo do período analisado,
 
 ![Evolução mensal do faturamento](imagens/evolucao_mensal_faturamento.png)
 
+### Faturamento por linha de produto
+
+Classic Cars lidera o faturamento, seguida por Vintage Cars e Motorcycles.
+
+![Faturamento por linha de produto](imagens/faturamento_por_linha_produto.png)
+
 ## 💡 Insights de negócio
 
 A análise identificou oportunidades e pontos de atenção:
