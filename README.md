@@ -48,6 +48,14 @@ A base é carregada diretamente de um repositório público durante a execução
 - **Clientes estratégicos:** 23 clientes classificados como de alto valor e frequência representam 47,24% do faturamento.
 - **Análise de Pareto:** 57 dos 92 clientes concentram aproximadamente 80% da receita.
 
+## 📊 Visualização dos resultados
+
+### Evolução mensal do faturamento
+
+O gráfico apresenta a evolução do faturamento ao longo do período analisado, destacando os picos observados em novembro de 2003 e novembro de 2004.
+
+![Evolução mensal do faturamento](imagens/evolucao_mensal_faturamento.png)
+
 ## 💡 Insights de negócio
 
 A análise identificou oportunidades e pontos de atenção:
