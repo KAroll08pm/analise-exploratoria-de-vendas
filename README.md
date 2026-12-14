@@ -1,2 +1,99 @@
-# analise-exploratoria-de-vendas
-Projeto de análise exploratória de dados de vendas utilizando Python, Pandas e Matplotlib, com foco em desempenho comercial, produtos, clientes e tendências de vendas. 
+# 📊 Análise Exploratória de Dados — Vendas
+
+Projeto de análise exploratória de dados desenvolvido com **Python, Pandas e Matplotlib**, com o objetivo de investigar o desempenho comercial, identificar padrões de vendas e compreender o comportamento de clientes e produtos.
+
+## 🎯 Objetivo
+
+Analisar os dados históricos de vendas para identificar oportunidades de negócio, padrões temporais, desempenho de produtos, mercados relevantes e concentração de faturamento por cliente.
+
+## 📁 Base de dados
+
+- **Arquivo:** `sales_data_sample.csv`
+- **Registros:** 2.823
+- **Colunas:** 25
+- **Período analisado:** janeiro de 2003 a maio de 2005
+- **Moeda:** dólar americano (US$)
+
+A base é carregada diretamente de um repositório público durante a execução do notebook.
+
+## 🛠️ Tecnologias utilizadas
+
+- Python
+- Pandas
+- Matplotlib
+- Google Colab
+- Jupyter Notebook
+
+## 🔎 Etapas da análise
+
+1. Carregamento e inspeção dos dados.
+2. Verificação de tipos de dados, valores ausentes e duplicidades.
+3. Análise dos indicadores gerais de vendas.
+4. Desempenho das linhas e dos produtos.
+5. Análise geográfica do faturamento.
+6. Evolução mensal das vendas e investigação de sazonalidade.
+7. Comparação do desempenho dos produtos em novembro de 2003 e 2004.
+8. Análise de frequência de compras e ticket médio dos clientes.
+9. Segmentação de clientes.
+10. Análise de concentração de faturamento e Pareto.
+
+## 📈 Principais resultados
+
+- **Faturamento total:** US$ 10.032.628,85.
+- **Pedidos únicos:** 307.
+- **Unidades vendidas:** 99.067.
+- **Principal mercado:** Estados Unidos, com aproximadamente US$ 3,63 milhões em faturamento.
+- **Principal linha de produtos:** Classic Cars, com aproximadamente US$ 3,92 milhões.
+- **Destaque temporal:** novembro apresentou o maior faturamento nos anos completos de 2003 e 2004.
+- **Clientes estratégicos:** 23 clientes classificados como de alto valor e frequência representam 47,24% do faturamento.
+- **Análise de Pareto:** 57 dos 92 clientes concentram aproximadamente 80% da receita.
+
+## 💡 Insights de negócio
+
+A análise identificou oportunidades e pontos de atenção:
+
+- Fortalecer o relacionamento com clientes de alto valor e frequência.
+- Desenvolver estratégias para incentivar a recompra dos clientes regulares.
+- Investigar o crescimento das linhas Planes, Motorcycles e Vintage Cars.
+- Acompanhar as oscilações de faturamento dos produtos da linha Classic Cars.
+- Considerar o desempenho de novembro no planejamento comercial, investigando a possível sazonalidade.
+
+## ⚠️ Limitações da análise
+
+- O ano de 2005 possui dados somente até maio.
+- A comparação específica de crescimento e queda dos produtos considera novembro de 2003 e novembro de 2004.
+- A segmentação utiliza critérios exploratórios baseados nos quartis da própria amostra.
+- Os padrões temporais observados não comprovam sazonalidade de longo prazo, pois há apenas dois anos completos disponíveis.
+
+## ▶️ Como executar o projeto
+
+1. Acesse o notebook `analise_vendas_notebook_revisado.ipynb`.
+2. Abra o arquivo no [Google Colab](https://colab.research.google.com/).
+3. Execute as células em ordem, utilizando a opção **Ambiente de execução → Executar tudo**.
+
+As bibliotecas utilizadas são:
+
+```bash
+pip install pandas matplotlib
+```
+
+A base de dados é carregada diretamente pelo código do notebook, portanto é necessário ter conexão com a internet durante a execução.
+
+## 📂 Estrutura do repositório
+
+```text
+analise-exploratoria-de-vendas/
+│
+├── analise_vendas_notebook_revisado.ipynb
+└── README.md
+```
+
+## 👩‍💻 Autora
+
+**KAroll08pm**
+
+Projeto desenvolvido para estudo e construção de portfólio na área de Análise de Dados.
+
+---
+
+*Este projeto demonstra a aplicação de técnicas de análise exploratória de dados para transformar informações comerciais em insights que podem apoiar decisões de negócio.*
