@@ -62,6 +62,12 @@ Classic Cars lidera o faturamento, seguida por Vintage Cars e Motorcycles.
 
 ![Faturamento por linha de produto](imagens/faturamento_por_linha_produto.png)
 
+### Faturamento por país
+
+Os Estados Unidos lideram o faturamento, seguidos por Espanha e França, indicando a relevância desses mercados para o resultado comercial.
+
+![Faturamento por país](imagens/faturamento_por_pais.png)
+
 ## 💡 Insights de negócio
 
 A análise identificou oportunidades e pontos de atenção:
