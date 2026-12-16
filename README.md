@@ -93,6 +93,14 @@ O grupo de alto valor e frequência reúne 23 clientes e representa 47,24% do fa
 
 O maior ticket médio pertence ao grupo de alto ticket, com US$ 46.289,78 por pedido.
 
+### Análise de Pareto e concentração de clientes
+
+A análise de Pareto identificou que **57 dos 92 clientes (61,96%) são responsáveis por 80,07% do faturamento total**. Os outros 35 clientes representam os 19,93% restantes.
+
+Além disso, os 20 maiores clientes concentram 43,61% da receita, e o Euro Shopping Channel lidera individualmente, com participação de 9,09%.
+
+Esses resultados evidenciam a importância dos principais clientes para o desempenho comercial e reforçam a necessidade de estratégias de retenção, fidelização e acompanhamento da carteira.
+
 **Insight de negócio:** a empresa deve priorizar a retenção dos clientes de alto valor e frequência, sem deixar de desenvolver estratégias para estimular a evolução dos clientes regulares e ampliar sua contribuição financeira.
 
 **Insight de negócio:** manter o relacionamento com os clientes estratégicos e desenvolver ações de fidelização e crescimento para os demais clientes pode contribuir para a estabilidade e expansão do faturamento.
