@@ -80,6 +80,13 @@ Os pedidos com status Shipped concentram a maior parte do faturamento registrado
 
 ![Faturamento por status dos pedidos](imagens/faturamento_por_status.png)
 
+### Concentração de faturamento por cliente
+
+A análise de concentração revelou que os cinco maiores clientes representam 21,39% do faturamento total, enquanto os dez maiores concentram 29,45%. Ao ampliar a análise para os vinte principais clientes, a participação acumulada chega a 43,61%.
+
+O Euro Shopping Channel é o principal cliente, responsável por 9,09% da receita. Apesar da relevância dos maiores compradores, os demais clientes representam 56,39% do faturamento, demonstrando que a receita está distribuída entre diferentes participantes da carteira.
+
+**Insight de negócio:** manter o relacionamento com os clientes estratégicos e desenvolver ações de fidelização e crescimento para os demais clientes pode contribuir para a estabilidade e expansão do faturamento.
 ## 💡 Insights de negócio
 
 A análise identificou oportunidades e pontos de atenção:
