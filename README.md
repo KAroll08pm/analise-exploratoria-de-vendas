@@ -85,6 +85,15 @@ Os pedidos com status Shipped concentram a maior parte do faturamento registrado
 A análise de concentração revelou que os cinco maiores clientes representam 21,39% do faturamento total, enquanto os dez maiores concentram 29,45%. Ao ampliar a análise para os vinte principais clientes, a participação acumulada chega a 43,61%.
 
 O Euro Shopping Channel é o principal cliente, responsável por 9,09% da receita. Apesar da relevância dos maiores compradores, os demais clientes representam 56,39% do faturamento, demonstrando que a receita está distribuída entre diferentes participantes da carteira.
+### Segmentação de clientes e contribuição financeira
+
+A segmentação identificou três perfis de clientes: regulares, de alto valor e frequência, e de alto ticket médio.
+
+O grupo de alto valor e frequência reúne 23 clientes e representa 47,24% do faturamento total, sendo o segmento de maior contribuição financeira. Os clientes regulares correspondem a 59 participantes e geram 43,53% da receita, enquanto os 10 clientes de alto ticket médio representam 9,23%.
+
+O maior ticket médio pertence ao grupo de alto ticket, com US$ 46.289,78 por pedido.
+
+**Insight de negócio:** a empresa deve priorizar a retenção dos clientes de alto valor e frequência, sem deixar de desenvolver estratégias para estimular a evolução dos clientes regulares e ampliar sua contribuição financeira.
 
 **Insight de negócio:** manter o relacionamento com os clientes estratégicos e desenvolver ações de fidelização e crescimento para os demais clientes pode contribuir para a estabilidade e expansão do faturamento.
 ## 💡 Insights de negócio
